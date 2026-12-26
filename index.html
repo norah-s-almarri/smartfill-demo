@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmartFill | Sample Lab</title><link rel="stylesheet" href="style.css">
+<header>SmartFill <small>Offline OCR / Demo</small></header>
+<h1>From image to form.</h1>Read a sample request, verify the fields and approve a local preview.
+<main><section><small>01 / Source image</small><canvas width="740" height="340" aria-label="Sample request for 24 notebooks for Studio"></canvas>
+<button id="scan">Extract text</button><output id="status" aria-live="polite"></output></section>
+<section><h2>02 / Review fields</h2><form><label>Item<input required readonly></label><label>Quantity<input required readonly type="number" min="1" max="999"></label><label>Team<input required readonly></label><button id="approve" disabled>Approve preview</button></form><output id="result"></output></section></main>
+<footer>Fictional sample only · Nothing is submitted or saved<button id="reset">Reset</button></footer>
+<script src="tesseract.min.js"></script><script src="app.js"></script></html>

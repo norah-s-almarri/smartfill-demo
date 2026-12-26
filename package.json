@@ -1,0 +1,1 @@
+{"name":"smartfill-demo","private":true,"scripts":{"build":"node build.cjs"},"dependencies":{"@tesseract.js-data/eng":"1.0.0","tesseract.js":"6.0.1"}}
